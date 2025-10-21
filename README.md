@@ -30,12 +30,20 @@ Below, we've provided an outline for your response but feel free to modify it as
 
 ### Response
 
-[Replace with your explanation of the concept with an analogy]
+According to Google, a function is a “reusable block of code that performs a specific task.” This basically means you can write it once, and use it whenever you want, and it saves you the headache of typing the same code over and over to have it do something.
+
+Picture a function like a vending machine. You put in your choice like for example say the chips you want are option E3. You would put in "E" and "3" and then the machine vends and the chips come out. A function works similarly, you give it some type of input (the parameter), it works its magic and gives you back the result you wanted.
 
 Check out this example:
 
-```js
-// Add your example here
-```
+const addNumbers = (a, b) => {
+  return a + b;
+};
 
-[Replace with your explanation of the example and explanation of the syntax]
+Here is an arrow function called addNumbers.  The parameters here are a and b, which we replace for number values when the function in invoked. Then inside the curly braces, it adds them up and returns the sum.
+
+To use it, Invoke it like this:
+
+addNumbers(3, 5);
+
+That’ll give you an 8. So, basically, functions are life-savers when you’re trying not to repeat yourself. 
